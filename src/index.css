@@ -1063,3 +1063,95 @@ body {
   letter-spacing: 0.08em;
   font-weight: 600;
 }
+
+/* Y2K SCRAPBOOK BUTTONS */
+.pill {
+  padding: 11px 22px;
+  border-radius: 12px;
+  font-family: var(--sans);
+  font-weight: 700;
+  font-size: 0.9rem;
+  letter-spacing: 0.01em;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border: 2px solid #2b1d12;
+  transition: transform 0.14s ease, box-shadow 0.14s ease, background 0.18s ease;
+}
+.pill.primary {
+  background: var(--accent);
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.25);
+  box-shadow: 4px 4px 0 #fff3b0;
+}
+.pill.ghost {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  border: 1.5px dashed rgba(255, 107, 74, 0.65);
+  box-shadow: 4px 4px 0 rgba(255, 42, 56, 0.3);
+}
+
+/* MOBILE RESPONSIVE FIX */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 96px 22px 60px;
+    gap: 24px;
+    min-height: auto;
+  }
+  .hero-header {
+    top: 18px;
+    left: 22px;
+    right: 22px;
+    gap: 8px;
+  }
+  .hero-copy {
+    width: 100%;
+    max-width: 100%;
+    order: 2;
+  }
+  .headline {
+    height: auto !important;
+    min-height: 180px;
+    margin-bottom: 8px;
+  }
+  .hero-card {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    width: 100% !important;
+    height: 360px !important;
+    order: 1;
+    margin-top: 12px;
+    pointer-events: auto;
+  }
+  .scrapbook-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+  }
+  .intro, .sticky-note {
+    max-width: 100%;
+  }
+  .y2k-sticker {
+    display: none;
+  }
+  .btns {
+    width: 100%;
+  }
+  .btns .pill {
+    flex: 1;
+    min-width: 140px;
+  }
+  .playground, .experience, .contact {
+    padding: 72px 22px;
+  }
+  .contact {
+    padding-bottom: 120px;
+  }
+}
